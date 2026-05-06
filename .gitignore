@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+*.pkl
+*.joblib
+.env
+
+venv/
+anaconda_projects/
+*.csv
